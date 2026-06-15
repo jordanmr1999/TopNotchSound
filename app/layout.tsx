@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Top Notch Sound — Custom Speakers, Built for Carnival & Beyond",
+  title: "Top Notch Sound: Custom Speakers, Built for Carnival & Beyond",
   description:
-    "Trinidad-built, production-grade speakers for large events, carnival sound trucks, and your living room. Custom-engineered audio — now for everyone. Try the AI Sound Matcher.",
+    "Trinidad-built, production-grade speakers for large events, carnival sound trucks, and your living room. Custom-engineered audio, now for everyone. Try the AI Sound Matcher.",
   keywords: [
     "speakers",
     "custom speakers",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "PA system",
   ],
   openGraph: {
-    title: "Top Notch Sound — Custom Speakers, Built for Carnival & Beyond",
+    title: "Top Notch Sound: Custom Speakers, Built for Carnival & Beyond",
     description:
       "Production-grade, custom-built speakers from Trinidad. Find your perfect system with the AI Sound Matcher.",
     type: "website",

@@ -5,7 +5,7 @@ const pillars = [
   {
     title: "Large Events & Touring",
     blurb:
-      "Flyable line arrays, sub walls and stage rigs engineered for festivals, concerts and stadiums — predictable coverage from the front row to the back fence.",
+      "Flyable line arrays, sub walls and stage rigs engineered for festivals, concerts and stadiums, with predictable coverage from the front row to the back fence.",
     points: ["Line arrays", "Stage monitors", "System design"],
     icon: ArrayIcon,
   },
@@ -19,7 +19,7 @@ const pillars = [
   {
     title: "Home & Small Spaces",
     blurb:
-      "The same engineering, scaled down — bookshelf monitors, floor-standing towers and all-in-one party boxes for living rooms, yards and small venues.",
+      "The same engineering, scaled down: bookshelf monitors, floor-standing towers and all-in-one party boxes for living rooms, yards and small venues.",
     points: ["Bookshelf", "Floor-standing", "Portable PA"],
     icon: HomeIcon,
   },
@@ -35,7 +35,7 @@ export function Capabilities() {
             One workshop. Every scale of <span className="text-gradient">sound.</span>
           </>
         }
-        subtitle="From a truck thundering through J'ouvert to a tower in your living room — every system is custom-built to order in Trinidad."
+        subtitle="From a truck thundering through J'ouvert to a tower in your living room. Every system is custom-built to order in Trinidad."
       />
 
       <div className="mt-14 grid gap-5 md:grid-cols-3">

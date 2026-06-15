@@ -12,7 +12,7 @@ type Message =
   | { id: number; role: "bot"; result: MatchResult };
 
 const GREETING =
-  "Hey 👋 I'm the Sound Matcher. Tell me about your space or event — the size, the crowd, indoor or outdoor, and what it's for — and I'll match you to the right system. Try a prompt below or just type.";
+  "Hey 👋 I'm the Sound Matcher. Tell me about your space or event: the size, the crowd, indoor or outdoor, and what it's for, and I'll match you to the right system. Try a prompt below or just type.";
 
 const STARTER_CHIPS = [
   "A small bedroom setup",
@@ -87,7 +87,7 @@ export function Matcher() {
               <br className="hidden sm:block" /> <span className="text-gradient">Get the right system.</span>
             </>
           }
-          subtitle="No spec sheets, no jargon. Tell it what you're planning in plain English and it recommends from our catalog — instantly."
+          subtitle="No spec sheets, no jargon. Tell it what you're planning in plain English and it recommends from our catalog, instantly."
         />
 
         {/* chat window */}
@@ -144,7 +144,7 @@ export function Matcher() {
         {/* how it works */}
         <div className="mt-8 grid gap-3 sm:grid-cols-3">
           {[
-            ["1", "Describe it", "Space size, crowd, indoor/outdoor, budget — however you'd say it."],
+            ["1", "Describe it", "Space size, crowd, indoor/outdoor, budget. However you'd say it."],
             ["2", "We match", "It reads your needs and scores every model in the catalog."],
             ["3", "You decide", "Get ranked picks with the reasoning, then request a quote."],
           ].map(([n, t, d]) => (

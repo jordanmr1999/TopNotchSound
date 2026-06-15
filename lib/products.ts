@@ -100,7 +100,7 @@ export const products: Product[] = [
     coverage: "100° × 60°",
     accent: "#ff8a3d",
     description:
-      "A floor-standing tower for proper living-room listening — effortless dynamics for movie nights and house parties alike.",
+      "A floor-standing tower for proper living-room listening, with effortless dynamics for movie nights and house parties alike.",
     highlights: ["Floor-standing 3-way", 'Down-firing 8" passive radiator', "Custom veneer options"],
     model: { kind: "tower", woofers: 2, wooferSize: 0.4, horn: true, size: [0.95, 3.2, 0.95], tint: "#161618" },
   },
@@ -204,7 +204,7 @@ export const products: Product[] = [
     coverage: "Long-throw forward",
     accent: "#ff5a1f",
     description:
-      "Our signature mobile rig — a truck-mounted array and sub wall built to push clean, long-throw sound down the avenue for hours. Designed around your truck and route.",
+      "Our signature mobile rig: a truck-mounted array and sub wall built to push clean, long-throw sound down the avenue for hours. Designed around your truck and route.",
     highlights: ["Built to your chassis", "Generator + power management", "Road-march voiced & weather-sealed"],
     model: { kind: "array", woofers: 4, wooferSize: 0.34, horn: true, size: [1.5, 4.2, 1.0], tint: "#101012" },
   },

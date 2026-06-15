@@ -4,7 +4,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 const steps = [
   ["Design", "We spec the system around your space, your crowd and your sound."],
   ["Build", "Cabinets cut, braced and finished by hand in our workshop."],
-  ["Tune", "Voiced and stress-tested — often on the road, at full tilt."],
+  ["Tune", "Voiced and stress-tested, often on the road, at full tilt."],
   ["Deliver", "Installed, dialled in, and ready for the first note."],
 ];
 
@@ -31,7 +31,7 @@ export function Craft() {
           />
           <Reveal delay={2}>
             <p className="mt-6 text-base leading-relaxed text-muted">
-              Top Notch Sound was forged on the road — building the rigs that carry the road march
+              Top Notch Sound was forged on the road, building the rigs that carry the road march
               through heat, rain and twelve-hour days. If a speaker can survive Carnival, it can
               handle your living room.
             </p>
@@ -76,7 +76,7 @@ export function Craft() {
               going to live.&rdquo;
             </p>
             <p className="relative mt-3 font-mono text-[11px] uppercase tracking-[0.18em] text-faint">
-              — The Top Notch Sound workshop
+              The Top Notch Sound workshop
             </p>
           </div>
         </Reveal>

@@ -35,7 +35,7 @@ export function Contact() {
           <Reveal delay={2}>
             <p className="max-w-md text-base leading-relaxed text-muted">
               Every build starts with a conversation. Send us the details and we&apos;ll come back
-              with a recommendation and a price — usually within a couple of days.
+              with a recommendation and a price, usually within a couple of days.
             </p>
           </Reveal>
 
@@ -62,9 +62,9 @@ export function Contact() {
                   <span className="flex h-14 w-14 items-center justify-center rounded-full bg-accent/15 text-accent">
                     <CheckIcon />
                   </span>
-                  <h3 className="text-xl font-semibold text-foreground">Thanks — message sent!</h3>
+                  <h3 className="text-xl font-semibold text-foreground">Thanks, message sent!</h3>
                   <p className="max-w-xs text-sm text-muted">
-                    We&apos;ll be in touch shortly. (This is a mockup — no message was actually sent.)
+                    We&apos;ll be in touch shortly. (This is a mockup, so no message was actually sent.)
                   </p>
                   <button
                     onClick={() => setSent(false)}

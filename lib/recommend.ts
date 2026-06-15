@@ -218,7 +218,7 @@ export function recommend(input: string): MatchResult {
     return {
       understanding,
       summary:
-        "Tell me a little about where you'll use it — the size of the space or crowd, indoor or outdoor, and what it's for (home listening, a party, a wedding, carnival…). I'll match you to the right system.",
+        "Tell me a little about where you'll use it: the size of the space or crowd, indoor or outdoor, and what it's for (home listening, a party, a wedding, carnival…). I'll match you to the right system.",
       picks: [],
       needsMoreInfo: true,
     };
@@ -252,7 +252,7 @@ export function recommend(input: string): MatchResult {
   let summary: string;
   if (picks.length === 0) {
     summary =
-      "I couldn't pin down a clean match from that — could you add the rough space size or crowd, and whether it's indoor or outdoor?";
+      "I couldn't pin down a clean match from that. Could you add the rough space size or crowd, and whether it's indoor or outdoor?";
   } else {
     const lead = bits.length ? `For ${bits.join(", ")}, ` : "Based on that, ";
     summary = `${lead}here's what I'd reach for. ${

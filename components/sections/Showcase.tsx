@@ -28,7 +28,7 @@ export function Showcase() {
               Spin it. Inspect it. <span className="text-gradient">Then make it yours.</span>
             </>
           }
-          subtitle="Every model is rendered in real time — drag to rotate, scroll to zoom. Pick any system to explore it up close."
+          subtitle="Every model is rendered in real time. Drag to rotate, scroll to zoom, and pick any system to explore it up close."
         />
 
         <div className="mt-12 grid min-w-0 gap-6 lg:grid-cols-[1.15fr_0.85fr]">
